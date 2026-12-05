@@ -1,0 +1,1027 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="One Photo. Endless Possibilities. Experience AI photography, virtual photoshoots, AI twins, cinematic videos and special occasion portraits.">
+<title>Instyle Digital Media | One Photo. Endless Possibilities.</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black: #101014;
+  --dark: #18171e;
+  --lavender: #b9a5e8;
+  --purple: #9275ca;
+  --white: #ffffff;
+  --muted: #aaa6b3;
+  --light: #f5f2fa;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--black);
+  color: var(--white);
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+button { font-family: inherit; cursor: pointer; }
+
+.container {
+  width: min(1180px, 90%);
+  margin: auto;
+}
+
+.section { padding: 90px 0; }
+
+.section-heading {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 48px;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 5vw, 48px);
+  margin-bottom: 15px;
+}
+
+.section-heading p { color: var(--muted); }
+
+.eyebrow {
+  color: var(--lavender);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.highlight { color: var(--lavender); }
+
+.btn {
+  display: inline-block;
+  padding: 14px 26px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: .25s;
+  border: 1px solid var(--lavender);
+}
+
+.btn-primary {
+  background: var(--lavender);
+  color: var(--black);
+}
+
+.btn-primary:hover {
+  background: var(--white);
+  border-color: var(--white);
+  transform: translateY(-3px);
+}
+
+.btn-outline { color: white; }
+.btn-outline:hover { background: var(--lavender); color: var(--black); }
+
+/* NAVIGATION */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(16,16,20,.96);
+  border-bottom: 1px solid #292631;
+  backdrop-filter: blur(15px);
+}
+
+.nav {
+  min-height: 76px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo span { color: var(--lavender); }
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 12px;
+  color: #ddd9e5;
+}
+
+.nav-links a:hover { color: var(--lavender); }
+
+.menu-toggle {
+  display: none;
+  background: none;
+  color: white;
+  border: 0;
+  font-size: 28px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 690px;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(12,11,17,.96) 5%, rgba(12,11,17,.75) 48%, rgba(12,11,17,.1) 100%),
+    url('images/Cinematic\ Blue-Purple\ Café\ Portrait.png') center 35%/cover;
+}
+
+.hero-content { max-width: 650px; padding: 90px 0; }
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 7vw, 78px);
+  line-height: 1.12;
+  margin-bottom: 20px;
+}
+
+.hero h1 span { color: var(--lavender); }
+
+.hero p {
+  color: #ddd9e5;
+  max-width: 520px;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.hero-buttons { display: flex; gap: 14px; flex-wrap: wrap; }
+
+.hero-tagline {
+  margin-top: 35px;
+  color: var(--lavender);
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* INTRO */
+
+.intro {
+  background: var(--light);
+  color: var(--black);
+  text-align: center;
+}
+
+.intro p {
+  max-width: 850px;
+  margin: auto;
+  color: #615c6b;
+  font-size: 17px;
+}
+
+/* SERVICES */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: var(--dark);
+  border: 1px solid #302c38;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--lavender);
+}
+
+.service-card img {
+  width: 100%;
+  height: 235px;
+  object-fit: cover;
+}
+
+.service-info { padding: 25px; }
+
+.service-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.service-info p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.text-link {
+  color: var(--lavender);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* OCCASIONS */
+
+.occasions {
+  background: #f4f1f8;
+  color: var(--black);
+}
+
+.occasions .section-heading p { color: #666; }
+
+.occasion-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.occasion {
+  position: relative;
+  height: 300px;
+  border-radius: 10px;
+  overflow: hidden;
+  color: white;
+}
+
+.occasion img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .4s;
+}
+
+.occasion:hover img { transform: scale(1.07); }
+
+.occasion::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 20%, rgba(0,0,0,.85));
+}
+
+.occasion h3 {
+  position: absolute;
+  bottom: 23px;
+  left: 22px;
+  z-index: 2;
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+}
+
+.occasion h3 small {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  color: #e4d9fa;
+  margin-top: 5px;
+}
+
+/* AI TWIN */
+
+.twin {
+  background: linear-gradient(130deg, #24202e, #111015);
+}
+
+.twin-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.twin-image img {
+  width: 100%;
+  max-height: 580px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.twin-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 5vw, 52px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.twin-content p { color: var(--muted); margin-bottom: 20px; }
+
+.feature-list {
+  list-style: none;
+  margin-bottom: 28px;
+}
+
+.feature-list li {
+  padding: 8px 0;
+  color: #e6e1ed;
+  font-size: 14px;
+}
+
+.feature-list li::before {
+  content: '✦';
+  color: var(--lavender);
+  margin-right: 12px;
+}
+
+/* HOW IT WORKS */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  text-align: center;
+}
+
+.step {
+  padding: 30px 22px;
+  background: var(--dark);
+  border-radius: 10px;
+}
+
+.step-number {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: var(--lavender);
+  color: var(--black);
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.step h3 { margin-bottom: 10px; }
+.step p { color: var(--muted); font-size: 13px; }
+
+/* PORTFOLIO */
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.portfolio-item {
+  height: 310px;
+  overflow: hidden;
+  border-radius: 9px;
+}
+
+.portfolio-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: .4s;
+}
+
+.portfolio-item:hover img { transform: scale(1.07); }
+
+/* PRICING */
+
+.pricing { background: #f5f2fa; color: var(--black); }
+
+.pricing .section-heading p { color: #666; }
+
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.price-card {
+  background: white;
+  padding: 28px 22px;
+  border-radius: 10px;
+  border: 1px solid #e6e0ef;
+}
+
+.price-card.featured {
+  background: #211d2a;
+  color: white;
+  border: 2px solid var(--lavender);
+  transform: translateY(-8px);
+}
+
+.price-card h3 { font-size: 17px; margin-bottom: 12px; }
+
+.price {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.price-card p { font-size: 12px; color: #777; margin-bottom: 18px; }
+.price-card.featured p { color: #ccc; }
+
+.price-card ul {
+  list-style: none;
+  font-size: 12px;
+  line-height: 2.5;
+  margin-bottom: 22px;
+}
+
+.price-card li::before {
+  content: '✓';
+  color: var(--purple);
+  margin-right: 8px;
+}
+
+/* CTA */
+
+.cta {
+  text-align: center;
+  background:
+    linear-gradient(rgba(15,13,22,.86), rgba(15,13,22,.9)),
+        url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1600&q=85') center/cover;
+}
+
+.cta h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 5vw, 55px);
+  margin-bottom: 15px;
+}
+
+.cta p { color: #ddd; margin-bottom: 28px; }
+
+/* CONTACT */
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.contact-info p { color: var(--muted); margin-bottom: 18px; }
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 14px;
+  background: var(--dark);
+  border: 1px solid #393441;
+  border-radius: 5px;
+  color: white;
+  font: inherit;
+}
+
+.contact-form textarea { min-height: 130px; resize: vertical; }
+
+/* FOOTER */
+
+footer {
+  background: #0a090d;
+  padding: 55px 0 25px;
+  border-top: 1px solid #292631;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 35px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.footer-content p { color: var(--muted); font-size: 13px; max-width: 330px; }
+.footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
+.footer-links a { font-size: 12px; color: var(--muted); }
+
+.copyright {
+  text-align: center;
+  border-top: 1px solid #28242f;
+  padding-top: 20px;
+  font-size: 11px;
+  color: #777;
+}
+
+@media(max-width: 950px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: var(--black);
+    flex-direction: column;
+    padding: 25px;
+  }
+  .nav-links.active { display: flex; }
+  .menu-toggle { display: block; }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .price-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media(max-width: 650px) {
+  .section { padding: 65px 0; }
+  .hero { min-height: 600px; background-position: 60% center; }
+  .services-grid, .occasion-grid, .steps,
+  .portfolio-grid, .twin-layout,
+  .contact-layout { grid-template-columns: 1fr; }
+  .price-grid { grid-template-columns: 1fr; }
+  .price-card.featured { transform: none; }
+  .occasion { height: 260px; }
+  .portfolio-item { height: 340px; }
+  .hero-content { padding: 70px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#home" class="logo">Instyle Digital<span>Media</span></a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation" onclick="toggleMenu()">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#occasions">Special Occasions</a></li>
+      <li><a href="#twin">AI Twin</a></li>
+      <li><a href="#portfolio">Gallery</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact" class="btn btn-primary">Get Started</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">The Future of Photography</div>
+      <h1>Your Image.<br>Your Style.<br><span>Your Experience.</span></h1>
+
+      <p>
+        Experience the magic of AI photography. Create stunning virtual photoshoots,
+        personalized AI twin portraits, and cinematic videos without stepping into a studio.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">Create Your Photoshoot</a>
+        <a href="#services" class="btn btn-outline">Explore Services</a>
+      </div>
+
+      <div class="hero-tagline">ONE PHOTO. ENDLESS POSSIBILITIES.</div>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+
+<section class="section intro">
+  <div class="container">
+    <div class="eyebrow">Reimagine Your Photography</div>
+    <div class="section-heading">
+      <h2>Professional Photography. <span class="highlight">A Whole New Way.</span></h2>
+    </div>
+    <p>
+      Imagine having access to your own personal photography studio anytime,
+      anywhere. Upload a photograph and let your imagination take over.
+      From glamorous birthday portraits to professional headshots, graduation
+      pictures and cinematic videos, we bring your vision to life with AI.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">What We Create</div>
+      <h2>Explore Our <span class="highlight">Experiences</span></h2>
+      <p>Personalized photography and creative experiences designed around you.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=85" alt="Virtual portrait photography">
+        <div class="service-info">
+          <h3>AI Virtual Photoshoots</h3>
+          <p>Transform everyday pictures into luxury fashion, lifestyle, glamour and professional portraits.</p>
+          <a href="#contact" class="text-link">Explore Photoshoots →</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=800&q=85" alt="Birthday celebration">
+        <div class="service-info">
+          <h3>Special Occasions</h3>
+          <p>Celebrate birthdays, anniversaries, holidays, milestones and unforgettable moments.</p>
+          <a href="#occasions" class="text-link">Explore Celebrations →</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/skool_cover (2).jpg" alt="AI twin portrait">
+        <div class="service-info">
+          <h3>AI Twin Studio</h3>
+          <p>Create your personalized AI twin and experience unlimited creative looks and locations.</p>
+          <a href="#twin" class="text-link">Meet Your AI Twin →</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=85" alt="Cinematic video">
+        <div class="service-info">
+          <h3>Cinematic Videos</h3>
+          <p>Turn your favorite photographs into engaging cinematic videos and social media reels.</p>
+          <a href="#contact" class="text-link">Create Your Video →</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="images/edit.jpg" alt="Professional photo portrait">
+        <div class="service-info">
+          <h3>Photo Editing</h3>
+          <p>Enhance, retouch, restore and transform existing photographs with creative AI editing.</p>
+          <a href="#contact" class="text-link">Edit Your Photos →</a>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=85" alt="School photography">
+        <div class="service-info">
+          <h3>School Picture Redo</h3>
+          <p>Give school portraits a fresh new look with updated backgrounds, lighting and professional styling.</p>
+          <a href="#contact" class="text-link">Redo Your School Picture →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- OCCASIONS -->
+
+<section class="section occasions" id="occasions">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Make Every Moment Special</div>
+      <h2>Celebrate Every <span class="highlight">Occasion</span></h2>
+      <p>Beautifully personalized photoshoots for life's biggest milestones.</p>
+    </div>
+
+    <div class="occasion-grid">
+
+      <a href="#contact" class="occasion">
+        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=85" alt="Birthday photoshoot">
+        <h3>Birthday Glam<small>Make your birthday unforgettable</small></h3>
+      </a>
+
+      <a href="#contact" class="occasion">
+        <img src="https://images.unsplash.com/photo-1467810563316-b5476525c0f9?auto=format&fit=crop&w=800&q=85" alt="New Year's celebration">
+        <h3>New Year's Celebration<small>Welcome the new year in style</small></h3>
+      </a>
+
+      <a href="#contact" class="occasion">
+        <img src="images/Confident Blue Graduation Portrait.png" alt="Graduation photos">
+        <h3>Graduation<small>Celebrate your accomplishments</small></h3>
+      </a>
+
+      <a href="#contact" class="occasion">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=85" alt="School portraits">
+        <h3>School Pictures<small>Fresh portraits for a new school year</small></h3>
+      </a>
+
+      <a href="#contact" class="occasion">
+        <img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=800&q=85" alt="Family celebration">
+        <h3>Family Moments<small>Memories worth keeping</small></h3>
+      </a>
+
+      <a href="#contact" class="occasion">
+        <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=800&q=85" alt="Holiday photography">
+        <h3>Holiday Portraits<small>Seasonal looks and festive memories</small></h3>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- AI TWIN -->
+
+<section class="section twin" id="twin">
+  <div class="container twin-layout">
+
+    <div class="twin-image">
+      <img src="images/3.png" alt="AI twin portrait example">
+    </div>
+
+    <div class="twin-content">
+      <div class="eyebrow">Your Digital Double</div>
+      <h2>Meet Your <span class="highlight">AI Twin.</span></h2>
+      <p>
+        What if you could have a personal photoshoot every day?
+        Create a personalized AI version of yourself and explore
+        endless possibilities without leaving home.
+      </p>
+
+      <ul class="feature-list">
+        <li>Personalized digital twin portraits</li>
+        <li>Luxury outfits and fashion styling</li>
+        <li>Beautiful locations and backgrounds</li>
+        <li>Multiple poses and expressions</li>
+        <li>Professional lifestyle and branding images</li>
+        <li>Consistent facial identity across images</li>
+      </ul>
+
+      <a href="#contact" class="btn btn-primary">Create Your AI Twin</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Simple. Creative. Personalized.</div>
+      <h2>Your Photoshoot in <span class="highlight">3 Easy Steps</span></h2>
+      <p>No studio appointments. No complicated process. Just upload, create and enjoy.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">01</div>
+        <h3>Upload Your Photo</h3>
+        <p>Choose a clear reference photograph to begin your personalized experience.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">02</div>
+        <h3>Choose Your Style</h3>
+        <p>Select your occasion, outfits, location, poses and creative direction.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">03</div>
+        <h3>Receive Your Creations</h3>
+        <p>Receive your finished digital photographs and cinematic videos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+
+<section class="section" id="portfolio">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">The Creative Gallery</div>
+      <h2>Imagine It. <span class="highlight">Create It.</span></h2>
+      <p>Explore the possibilities of AI-powered photography.</p>
+    </div>
+
+    <div class="portfolio-grid">
+      <div class="portfolio-item">
+        <img src="images/1.png" alt="Portrait example">
+      </div>
+      <div class="portfolio-item">
+        <img src="images/2.png" alt="Portrait example">
+      </div>
+      <div class="portfolio-item">
+        <img src="images/3a.png" alt="Lifestyle example">
+      </div>
+      <div class="portfolio-item">
+        <img src="images/4.png" alt="Professional portrait">
+      </div>
+      <div class="portfolio-item">
+        <img src="images/5.png" alt="Beauty portrait">
+      </div>
+      <div class="portfolio-item">
+        <img src="images/6.png" alt="Editorial portrait">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+
+<section class="section pricing" id="pricing">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Choose Your Experience</div>
+      <h2>Photography <span class="highlight">Packages</span></h2>
+      <p>Flexible experiences for every vision, occasion and budget.</p>
+    </div>
+
+    <div class="price-grid">
+
+      <div class="price-card">
+        <h3>Mini Session</h3>
+        <div class="price">Custom</div>
+        <p>Perfect for a quick refresh.</p>
+        <ul>
+          <li>5 AI photographs</li>
+          <li>One photoshoot theme</li>
+          <li>One outfit</li>
+          <li>Digital delivery</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline" style="color:#111">Select Package</a>
+      </div>
+
+      <div class="price-card">
+        <h3>Signature Session</h3>
+        <div class="price">Custom</div>
+        <p>Your personalized experience.</p>
+        <ul>
+          <li>10 AI photographs</li>
+          <li>Multiple poses</li>
+          <li>Up to two outfits</li>
+          <li>One photoshoot theme</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline" style="color:#111">Select Package</a>
+      </div>
+
+      <div class="price-card featured">
+        <h3>Luxury Experience</h3>
+        <div class="price">Custom</div>
+        <p>For the ultimate photoshoot.</p>
+        <ul>
+          <li>20 AI photographs</li>
+          <li>Multiple outfits</li>
+          <li>Multiple backgrounds</li>
+          <li>AI twin experience</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Select Package</a>
+      </div>
+
+      <div class="price-card">
+        <h3>Cinematic Experience</h3>
+        <div class="price">Custom</div>
+        <p>Bring your images to life.</p>
+        <ul>
+          <li>Custom AI photoshoot</li>
+          <li>Cinematic video</li>
+          <li>Multiple creative scenes</li>
+          <li>Social media-ready content</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline" style="color:#111">Select Package</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+
+<section class="section cta">
+  <div class="container">
+    <div class="eyebrow">Your Imagination Has No Limits</div>
+    <h2>Ready to See Yourself Differently?</h2>
+    <p>One photo is all it takes to begin creating something extraordinary.</p>
+    <a href="#contact" class="btn btn-primary">Start Your Photoshoot</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Let's Create Something Amazing</div>
+      <h2>Start Your <span class="highlight">Experience</span></h2>
+      <p>Tell us what you envision. We'll help bring your creative ideas to life.</p>
+    </div>
+
+    <div class="contact-layout">
+      <div class="contact-info">
+        <h2 style="font-family:'Playfair Display';font-size:35px;margin-bottom:20px">
+          Your Vision Starts Here.
+        </h2>
+        <p>
+          Whether you want a luxury birthday photoshoot, a professional
+          headshot, a graduation portrait or a personalized AI twin,
+          we're ready to help you create something special.
+        </p>
+        <p><span class="highlight">✦</span> Personalized AI photography</p>
+        <p><span class="highlight">✦</span> Special occasion experiences</p>
+        <p><span class="highlight">✦</span> Cinematic videos and editing</p>
+        <p><span class="highlight">✦</span> Convenient digital delivery</p>
+      </div>
+
+      <form class="contact-form" onsubmit="submitRequest(event)">
+        <input type="text" id="customerName" placeholder="Your Name" required>
+        <input type="email" id="customerEmail" placeholder="Email Address" required>
+
+        <select id="service" required>
+          <option value="">Select a Service</option>
+          <option>AI Virtual Photoshoot</option>
+          <option>Birthday Photoshoot</option>
+          <option>New Year's Celebration</option>
+          <option>Graduation Photography</option>
+          <option>School Picture Redo</option>
+          <option>AI Twin Studio</option>
+          <option>Cinematic Video</option>
+          <option>Photo Editing</option>
+          <option>Other Special Occasion</option>
+        </select>
+
+        <textarea id="message" placeholder="Tell us about your vision..."></textarea>
+
+        <button type="submit" class="btn btn-primary" style="width:100%">
+          Submit Your Request
+        </button>
+        <p id="formMessage" style="margin-top:12px;font-size:12px"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div>
+        <div class="logo">Instyle Digital<span>Media</span></div>
+        <p style="margin-top:15px">
+          Reimagining photography through creativity, innovation
+          and the power of artificial intelligence.
+        </p>
+        <p style="color:var(--lavender);margin-top:15px">
+          One Photo. Endless Possibilities.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#occasions">Occasions</a>
+        <a href="#twin">AI Twin</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> Instyle Digital Media All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById('navLinks').classList.toggle('active');
+}
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.getElementById('navLinks').classList.remove('active');
+  });
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+function submitRequest(event) {
+  event.preventDefault();
+
+  const name = document.getElementById('customerName').value;
+  const email = document.getElementById('customerEmail').value;
+  const service = document.getElementById('service').value;
+  const message = document.getElementById('message').value;
+
+  const subject = encodeURIComponent('AI Photography Service Request');
+  const body = encodeURIComponent(
+    `Name: ${name}\nEmail: ${email}\nService: ${service}\nDetails: ${message}`
+  );
+
+  // Replace with your business email address.
+  window.location.href =
+    `mailto:YOUR-EMAIL@example.com?subject=${subject}&body=${body}`;
+
+  document.getElementById('formMessage').textContent =
+    'Your email application will open with your request.';
+}
+</script>
+
+</body>
+</html>
