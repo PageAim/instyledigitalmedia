@@ -553,7 +553,7 @@ footer {
 
 <header>
   <div class="container nav">
-    <a href="#home" class="logo">Instyle Digital<span>Media</span></a>
+    <a href="#home" class="logo">Instyle Digital<span> Media</span></a>
 
     <button class="menu-toggle" aria-label="Toggle navigation" onclick="toggleMenu()">☰</button>
 
@@ -928,10 +928,30 @@ footer {
         <p><span class="highlight">✦</span> Convenient digital delivery</p>
       </div>
 
+      <form class="contact-form" onsubmit="submitRequest(event)">
+        <input type="text" id="customerName" placeholder="Your Name" required>
+        <input type="email" id="customerEmail" placeholder="Email Address" required>
 
+        <select id="service" required>
+          <option value="">Select a Service</option>
+          <option>AI Virtual Photoshoot</option>
+          <option>Birthday Photoshoot</option>
+          <option>New Year's Celebration</option>
+          <option>Graduation Photography</option>
+          <option>School Picture Redo</option>
+          <option>AI Twin Studio</option>
+          <option>Cinematic Video</option>
+          <option>Photo Editing</option>
+          <option>Other Special Occasion</option>
+        </select>
 
+        <textarea id="message" placeholder="Tell us about your vision..."></textarea>
 
-
+        <button type="submit" class="btn btn-primary" style="width:100%">
+          Submit Your Request
+        </button>
+        <p id="formMessage" style="margin-top:12px;font-size:12px"></p>
+      </form>
     </div>
   </div>
 </section>
@@ -942,7 +962,7 @@ footer {
   <div class="container">
     <div class="footer-content">
       <div>
-        <div class="logo">Instyle Digital<span>Media</span></div>
+        <div class="logo">AI <span>STUDIO.</span></div>
         <p style="margin-top:15px">
           Reimagining photography through creativity, innovation
           and the power of artificial intelligence.
@@ -963,7 +983,7 @@ footer {
     </div>
 
     <div class="copyright">
-      © <span id="year"></span> Instyle Digital Media All Rights Reserved.
+      © <span id="year"></span> Instyle Digital Media. All Rights Reserved.
     </div>
   </div>
 </footer>
